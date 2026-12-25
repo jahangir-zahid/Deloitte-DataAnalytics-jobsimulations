@@ -92,8 +92,6 @@ flowchart TD
     style M fill:#f97316,color:#171717,stroke:#171717
 ```
 
----
-
 ## 04 / Task 01 — Factory Downtime Analysis
 
 <sub>INDUSTRIAL OPERATIONS · TABLEAU</sub>
