@@ -1,7 +1,6 @@
 
 <div align="center">
 
-<!-- Industrial Editorial Header -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=171717&height=180&section=header&text=DAIKIBO%20INDUSTRIALS&fontSize=39&fontColor=F97316&fontAlignY=40&animation=fadeIn&desc=INDUSTRIAL%20DATA%20%2F%20BUSINESS%20INTELLIGENCE&descSize=13&descColor=E5E5E5&descAlignY=65"/>
 
 <br/>
