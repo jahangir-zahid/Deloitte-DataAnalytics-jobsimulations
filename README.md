@@ -20,8 +20,6 @@
 
 </div>
 
----
-
 ## 01 / Project Overview
 
 **Daikibo Industrials** is a data analytics case study completed as part of the **Deloitte Australia Data Analytics Virtual Internship on Forage**.
