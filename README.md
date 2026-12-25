@@ -62,8 +62,6 @@ The objective was to transform raw business data into structured insights using 
 
 </div>
 
----
-
 ## 03 / Analysis Workflow
 
 ```mermaid
