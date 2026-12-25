@@ -27,8 +27,6 @@ The project focuses on analysing two important business areas:
 
 The objective was to transform raw business data into structured insights using data analysis, visualization, and classification techniques.
 
----
-
 ## 02 / Project at a Glance
 
 <div align="center">
