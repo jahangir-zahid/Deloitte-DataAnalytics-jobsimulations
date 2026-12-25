@@ -14,10 +14,6 @@
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-Data_Analysis-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-openpyxl-3776AB?style=flat-square&logo=python&logoColor=white)
 
-<br/>
-
-*Turning industrial telemetry and workforce data into meaningful business insights.*
-
 </div>
 
 ## 01 / Project Overview
