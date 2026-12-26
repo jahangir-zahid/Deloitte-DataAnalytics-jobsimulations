@@ -262,7 +262,6 @@ Interested in data analytics, machine learning, and transforming raw information
 
 </div>
 
----
 
 <div align="center">
 
