@@ -134,7 +134,6 @@ Selecting a factory filters the device-type chart, allowing more focused analysi
 | Daikibo Berlin | Germany |
 | Daikibo Shenzhen | China |
 
----
 
 ## 05 / Task 02 — Gender Pay Equality Classification
 
