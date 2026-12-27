@@ -241,8 +241,6 @@ Completed through **Forage**.
 
 This project was developed as part of a virtual internship experience designed to simulate real-world data analytics tasks involving business operations and workforce analytics.
 
----
-
 ## 10 / Developer
 
 <div align="center">
