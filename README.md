@@ -210,7 +210,6 @@ Daikibo-Industrials/
 └── README.md
 ```
 
----
 
 ## 08 / Key Learnings
 
