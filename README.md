@@ -261,7 +261,6 @@ Interested in data analytics, machine learning, and transforming raw information
 
 </div>
 
-
 <div align="center">
 
 <sub>DAIKIBO INDUSTRIALS · DATA ANALYTICS CASE STUDY</sub>
