@@ -163,7 +163,6 @@ Evaluate employee compensation equality scores across factories and job roles, a
 
 `C-Level` · `VP` · `Director` · `Sr. Manager` · `Manager` · `Jr. Manager` · `Sr. Engineer` · `Engineer` · `Jr. Engineer` · `Operational Support` · `Machine Operator`
 
----
 
 ## 06 / Tools & Technologies
 
