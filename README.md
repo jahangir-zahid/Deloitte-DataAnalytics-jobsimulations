@@ -223,7 +223,6 @@ Through this project, I gained practical experience in:
 - Processing Excel spreadsheets using Python.
 - Converting raw data into meaningful business information.
 
-
 ## 09 / About the Internship
 
 <div align="center">
